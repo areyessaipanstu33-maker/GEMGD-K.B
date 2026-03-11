@@ -1,10 +1,10 @@
 body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: rgb(245, 161, 105);
-    color: rgb(142, 94, 49);
+    background-color: rgb(85, 106, 92);
+    color: rgb(33, 61, 33);
 }
 a{
-    color:rgb(112, 74, 39);
+    color:rgb(32, 45, 35);
     text-decoration: none;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
